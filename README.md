@@ -4,6 +4,8 @@ Clearo is an offline Mac cleanup app for macOS 13 or later.
 
 ## Download
 
+Website: **https://kssp-apps.github.io/clearo-app/**
+
 Get **[Clearo-1.0.0.dmg](https://github.com/kssp-apps/clearo-app/releases/latest)** from the Releases page.
 
 1. Open the DMG and drag **Clearo** into **Applications**.

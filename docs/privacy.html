@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clearo — Privacy Policy</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="">Clearo</a>
+<a class="link" href="./#features">Features</a><a class="link" href="privacy.html">Privacy</a><a class="link" href="terms.html">Terms</a>
+<a class="btn primary small" href="https://github.com/kssp-apps/clearo-app/releases/latest">Download</a></div></nav>
+<main class="legal">
+<h1 class="grad-text">Privacy Policy</h1>
+<p><strong>Effective date:</strong> 30 November 2026</p>
+<p><strong>Applies to:</strong> Clearo for macOS, version 1.0.0 and later</p>
+<p>Clearo runs entirely on your Mac. It has no accounts, no servers and no analytics.</p>
+<h2>What Clearo collects</h2>
+<p>Nothing. Clearo does not collect, store, sell or share any personal data. It contains:</p>
+<ul>
+<li>no analytics or telemetry</li>
+<li>no crash reporting</li>
+<li>no advertising</li>
+<li>no tracking</li>
+</ul>
+<h2>What Clearo reads on your Mac</h2>
+<p>To do its job, Clearo reads information locally, and it stays on your Mac:</p>
+<ul>
+<li><strong>File and folder details</strong> for the folders you choose to scan: names, sizes, dates and file contents. Contents are read only to find exact duplicates, by comparing checksums.</li>
+<li><strong>System information:</strong> disk space, memory, CPU load, battery, running processes, installed apps, startup items, and cache, log and browser-data locations.</li>
+<li><strong>Privacy permissions:</strong> if you grant Full Disk Access, the Permissions tool reads the list of permissions macOS has granted to apps.</li>
+</ul>
+<p>Clearo sends none of this anywhere.</p>
+<h2>What Clearo stores</h2>
+<ul>
+<li><strong>Size cache:</strong> a cache of folder sizes, to make scans faster, at <code>~/Library/Caches/Clearo/sizes.json</code>. It expires after 10 minutes.</li>
+<li><strong>Quarantine:</strong> a <code>.clearo-quarantine</code> folder, with its own index, inside a folder you scanned. It is created only when you choose to quarantine files.</li>
+<li><strong>Protection rules:</strong> an optional <code>.clearo-protect</code> rules file that you create yourself.</li>
+<li><strong>App preferences:</strong> such as your duplicate keep rule, stored in standard macOS user defaults.</li>
+</ul>
+<p>You can delete any of these at any time.</p>
+<h2>Network use</h2>
+<p>Clearo works fully offline. The only feature that uses the internet is the <strong>Updates</strong> tool, and only when you open it:</p>
+<ul>
+<li>It runs Apple's <code>softwareupdate -l</code> to check for macOS updates.</li>
+<li>If Homebrew is installed, it runs <code>brew outdated</code> to check your installed packages.</li>
+</ul>
+<p>Those requests go directly to Apple or Homebrew under their own privacy policies. Clearo turns Homebrew analytics off for every command it runs, and it uploads no data of its own.</p>
+<h2>Changes to your files</h2>
+<ul>
+<li><strong>Scanning:</strong> Scanning is read-only.</li>
+<li><strong>Moving files:</strong> Files move only after you confirm, and only to the macOS Trash or Clearo's Quarantine, where they can be restored.</li>
+<li><strong>Permanent deletion:</strong> The only permanent deletion is <strong>Empty Trash</strong>, and it asks you to confirm first.</li>
+</ul>
+<h2>Children</h2>
+<p>Clearo collects no data from anyone, including children.</p>
+<h2>Changes to this policy</h2>
+<p>Updates to this policy will be posted in this repository with a new effective date.</p>
+<h2>Contact</h2>
+<p>For questions, open an issue at <a href="https://github.com/kssp-apps/clearo-app/issues">https://github.com/kssp-apps/clearo-app/issues</a>.</p>
+</main>
+<footer><div class="wrap"><span class="sp">© 2026 Clearo · Not affiliated with Apple Inc.</span>
+<a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/kssp-apps/clearo-app/issues">Support</a></div></footer>
+</body></html>
