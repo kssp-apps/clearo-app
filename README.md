@@ -6,7 +6,12 @@ Clearo is an offline Mac cleanup app for macOS 13 or later.
 
 Website: **https://kssp-apps.github.io/clearo-app/**
 
-Get **[Clearo-1.0.0.dmg](https://github.com/kssp-apps/clearo-app/releases/latest)** from the Releases page.
+| Your Mac | Download |
+|---|---|
+| Apple silicon (M1 or later) | [Clearo-1.0.0-AppleSilicon.dmg](https://github.com/kssp-apps/clearo-app/releases/latest/download/Clearo-1.0.0-AppleSilicon.dmg) |
+| Intel | [Clearo-1.0.0-Intel.dmg](https://github.com/kssp-apps/clearo-app/releases/latest/download/Clearo-1.0.0-Intel.dmg) |
+
+To check which Mac you have, open the Apple menu and choose About This Mac. "Chip: Apple M…" means Apple silicon; "Processor: Intel" means Intel.
 
 1. Open the DMG and drag **Clearo** into **Applications**.
 2. The first time you open it, right-click Clearo and choose **Open**. The app isn't notarized by Apple, so macOS asks once.
