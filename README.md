@@ -27,3 +27,8 @@ Get **[Clearo-1.0.0.dmg](https://github.com/kssp-apps/clearo-app/releases/latest
 
 - macOS 13 Ventura or later
 - `/usr/bin/python3`, which comes with Apple's Command Line Tools
+
+## Legal
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Use](TERMS.md)
